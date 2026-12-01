@@ -1,0 +1,25 @@
+# Python
+venv/
+.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Material original con derechos de autor (NO subir)
+*.[eE][xX][eE]
+*.[sS][dD]3
+original/
+roms/
+
+# Salidas de Ghidra (proyectos pesados)
+*.gpr
+*.rep/
+*.lock
+*.lock~
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+.DS_Store
